@@ -12,15 +12,16 @@ script fetches 7-day weather forecasts and writes them to CSV files.
 
 - Python 3.10+
 - requests (HTTP client)
-- pytest + pytest-mock (testing)
+- pytest + pytest-mock + pytest-cov (testing)
 - Open-Meteo API (free, no key required)
 
 ## Commands
 
 - Install deps: `pip install -r requirements.txt`
 - Run the script: `python src/weather_fetcher.py`
-- Run all tests: `pytest tests/ -v`
+- Run all tests: `pytest tests/ -v` (coverage report printed automatically)
 - Run a single test: `pytest tests/test_weather_fetcher.py::test_name -v`
+- View HTML coverage report: open `htmlcov/index.html` after running tests
 
 ## Project structure
 

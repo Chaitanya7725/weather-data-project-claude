@@ -1,5 +1,24 @@
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
 .venv/
-*.csv
+venv/
+env/
+
+# Testing & coverage
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Output
+*.csv
+
+# OS
+.DS_Store
